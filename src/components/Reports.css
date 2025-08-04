@@ -1,0 +1,151 @@
+        /* Reports.css */
+
+        .reports-container {
+        padding: 30px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f9fafb;
+        min-height: 100vh;
+        }
+
+        .reports-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+        }
+
+        .reports-header h2 {
+        font-size: 24px;
+        color: #333;
+        }
+
+        .report-actions {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        }
+
+        .search-bar {
+        position: relative;
+        }
+
+        .search-bar input {
+        padding: 8px 12px 8px 35px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+        width: 250px;
+        }
+
+        .search-icon {
+        position: absolute;
+        top: 9px;
+        left: 10px;
+        color: #888;
+        }
+
+        .export-btn {
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        padding: 8px 14px;
+        font-size: 14px;
+        border-radius: 6px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        transition: background 0.3s;
+        }
+
+        .export-btn:hover {
+        background-color: #43a047;
+        }
+
+        .reports-table {
+        overflow-x: auto;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+
+        .reports-table table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 900px;
+        }
+
+        .reports-table th,
+        .reports-table td {
+        padding: 14px 18px;
+        text-align: left;
+        font-size: 14px;
+        border-bottom: 1px solid #eee;
+        }
+
+        .reports-table th {
+        background-color: #f4f6f8;
+        font-weight: bold;
+        color: #555;
+        }
+
+        .status-complete {
+        color: green;
+        font-weight: 600;
+        }
+
+        .status-pending {
+        color: orange;
+        font-weight: 600;
+        }
+
+        /* Print Button */
+        .print-btn {
+        padding: 6px 12px;
+        font-size: 13px;
+        background: #2196f3;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.3s;
+        }
+
+        .print-btn:hover {
+        background: #1976d2;
+        }
+
+        /* Responsive tweaks */
+        @media (max-width: 768px) {
+        .reports-header {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .report-actions {
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .search-bar input {
+            width: 100%;
+        }
+
+        .reports-table table {
+            font-size: 12px;
+        }
+        }
+        .print-btn {
+    padding: 6px 8px;
+    background-color: #4caf50;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    }
+    .print-btn:hover {
+    background-color: #388e3c;
+    }
+

@@ -1,0 +1,92 @@
+    .notifications-container {
+    padding: 2rem;
+    background: #f4f6f9;
+    min-height: 100vh;
+    box-sizing: border-box;
+    }
+
+    .notifications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    }
+
+    .notifications-header h2 {
+    font-size: 1.6rem;
+    margin: 0;
+    color: #2c3e50;
+    }
+
+    .notifications-header .actions {
+    display: flex;
+    gap: 10px;
+    }
+
+    .notifications-header .actions button {
+    background-color: #007bff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    color: white;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background 0.3s;
+    }
+
+    .notifications-header .actions button:hover {
+    background-color: #0056b3;
+    }
+
+    .notification-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    }
+
+    .notification-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: background 0.3s;
+    }
+
+    .notification-card.unread {
+    background: #e3f2fd;
+    }
+
+    .notification-message {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+    color: #34495e;
+    }
+
+    .notification-message svg {
+    color: #007bff;
+    }
+
+    .notification-actions button {
+    background: none;
+    border: none;
+    color: #d9534f;
+    font-size: 1.1rem;
+    cursor: pointer;
+    }
+
+    .notification-actions button:hover {
+    color: #b52b27;
+    }
+
+    .empty-text {
+    font-size: 1rem;
+    color: #777;
+
+    margin-top: 2rem;
+    text-align: center;
+    }

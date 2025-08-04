@@ -1,0 +1,277 @@
+        /* CibilCheck.css */
+
+        /* Root container */
+        .cibil-container {
+        display: flex;
+        flex-direction: column;
+        padding: 40px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: #f7f8fc;
+        color: #333;
+        }
+
+        /* Form section */
+        .form-section {
+        background: #fff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.07);
+        margin-bottom: 40px;
+        }
+
+        .form-section h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+        color: #1a237e;
+        text-align: center;
+        }
+
+        /* Form style */
+        .cibil-form {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        }
+
+        .cibil-form input {
+        padding: 12px 14px;
+        font-size: 15px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        transition: border 0.3s ease;
+        background-color: #fafafa;
+        }
+
+        .cibil-form input:focus {
+        border-color: #3f51b5;
+        outline: none;
+        background: #fff;
+        }
+
+        /* Submit button */
+        .cibil-form button {
+        grid-column: 1 / -1;
+        padding: 12px;
+        font-size: 16px;
+        background: #3f51b5;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+        }
+
+        .cibil-form button:hover {
+        background: #303f9f;
+        }
+
+        .cibil-form button:disabled {
+        background: #9fa8da;
+        cursor: not-allowed;
+        }
+
+        /* History section */
+        .history-section {
+        background: #fff;
+        padding: 25px 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+        }
+
+        .history-section h3 {
+        font-size: 20px;
+        margin-bottom: 20px;
+        color: #1a237e;
+        }
+
+        /* History items */
+        .history-section ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        }
+
+        .history-section li {
+        background: #f1f3f6;
+        margin-bottom: 15px;
+        padding: 15px;
+        border-radius: 10px;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        align-items: center;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        .history-info {
+        font-size: 15px;
+        font-weight: 500;
+        flex: 1;
+        margin-bottom: 8px;
+        }
+
+        .history-actions {
+        display: flex;
+        gap: 10px;
+        }
+
+        .history-actions button {
+        padding: 8px 14px;
+        font-size: 14px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        }
+
+        .history-actions button:first-child {
+        background: #4caf50;
+        color: white;
+        }
+
+        .history-actions button:first-child:hover {
+        background: #388e3c;
+        }
+
+        .history-actions button:last-child {
+        background: #f44336;
+        color: white;
+        }
+
+        .history-actions button:last-child:hover {
+        background: #d32f2f;
+        }
+
+        /* Clear all button */
+        .clear-history {
+        margin-top: 20px;
+        padding: 10px 20px;
+        font-size: 15px;
+        background: #e53935;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+        }
+
+        .clear-history:hover {
+        background: #c62828;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+        .cibil-form {
+            grid-template-columns: 1fr;
+        }
+
+        .history-section li {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .history-actions {
+            width: 100%;
+            justify-content: flex-start;
+        }
+        }
+
+        /* Loan Summary Section */
+    .loan-summary-section {
+    background: #ffffff;
+    padding: 30px;
+    margin-bottom: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: box-shadow 0.3s ease;
+    }
+
+    .loan-summary-section:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.09);
+    }
+
+    .loan-summary-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: #1a237e;
+    margin-bottom: 20px;
+    text-align: center;
+    }
+
+    .loan-summary-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    }
+
+    .loan-summary-table th,
+    .loan-summary-table td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    }
+
+    .loan-summary-table th {
+    background-color: #3f51b5;
+    color: white;
+    font-weight: 600;
+    }
+
+    .loan-summary-table tr:hover {
+    background-color: #f1f3f6;
+    cursor: pointer;
+    }
+
+    .loan-summary-table td {
+    color: #444;
+    }
+
+    /* Highlight values */
+    .loan-summary-table td.amount {
+    font-weight: bold;
+    color: #2e7d32;
+    }
+
+    .loan-summary-table td.status {
+    font-weight: 500;
+    color: #d84315;
+    }
+
+    /* Responsive handling */
+    @media (max-width: 768px) {
+    .loan-summary-table {
+        font-size: 14px;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    }
+
+    /* Print Support */
+    @media print {
+    .loan-summary-section {
+        box-shadow: none !important;
+        page-break-inside: avoid;
+    }
+
+    .loan-summary-table th {
+        background: #3f51b5 !important;
+        -webkit-print-color-adjust: exact;
+        color: white !important;
+    }
+
+    .loan-summary-table tr {
+        background-color: white !important;
+    }
+
+    .loan-summary-table td.status {
+        color: #d84315 !important;
+    }
+
+    .loan-summary-table td.amount {
+        color: #2e7d32 !important;
+    }
+    }
+
+
+        

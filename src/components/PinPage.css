@@ -1,0 +1,113 @@
+    /* Root Layout */
+    .pinpage-container {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    }
+
+    /* Left Side: PIN Form */
+    .pin-left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    }
+
+    .pin-box {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    }
+
+    .pin-box h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #333;
+    }
+
+    .password-wrapper {
+    position: relative;
+    margin-bottom: 20px;
+    }
+
+    .password-wrapper input {
+    width: 100%;
+    padding: 12px 40px 12px 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    .password-wrapper input:focus {
+    border-color: #2575fc;
+    outline: none;
+    box-shadow: 0 0 6px rgba(37, 117, 252, 0.3);
+    }
+
+    .eye-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    }
+
+    .pin-box button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    color: white;
+    background-color: #2575fc;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    }
+
+    .pin-box button:hover {
+    background-color: #1a56d3;
+    }
+
+    .back-btn {
+    margin-top: 15px;
+    background-color: #777;
+    }
+
+    .back-btn:hover {
+    background-color: #555;
+    }
+
+    /* Right Side: Animation */
+    .pin-right {
+    flex: 1;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    }
+
+    .pin-right lottie-player {
+    width: 100%;
+    max-width: 450px;
+    }
+
+    /* Responsive */
+    @media screen and (max-width: 768px) {
+    .pinpage-container {
+        flex-direction: column;
+    }
+
+    .pin-right {
+        padding: 20px;
+    }
+    }
